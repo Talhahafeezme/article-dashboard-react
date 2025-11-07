@@ -1,11 +1,15 @@
-# Article Dashboard (React frontend)
+# 🧩 Article Dashboard - React Frontend
 
-## Setup
-1. `cd react-app`
-2. `npm install`
-3. Start dev server: `npm start` (opens at http://localhost:3000)
+This React app connects with the WordPress plugin `article-dashboard` via REST API to display and manage articles.
 
-### Environment & Auth
-The app expects a JWT token to be available. For local testing you can set the token in the browser console:
-```js
-localStorage.setItem('authToken', 'Bearer eyJ...your-token...');
+## 🔧 Features
+- Fetches `/article/v1/list` with JWT authentication
+- Search, pagination, inline editing of reading time
+- Secure thumbnail upload to `/article/v1/upload-thumbnail`
+- Clean architecture using hooks and services
+
+## 🧠 Setup
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/article-dashboard-react.git
+   cd article-dashboard-react

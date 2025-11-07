@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { uploadThumbnail } from "../services/upload";
 
-export default function UploadThumbnail({ articles = [] }) {
+export default function UploadThumbnail({ articles = [], showTitle = true }) {
   const [selectedArticle, setSelectedArticle] = useState("");
   const [file, setFile] = useState(null);
   const [uploading, setUploading] = useState(false);
@@ -33,8 +33,8 @@ export default function UploadThumbnail({ articles = [] }) {
   };
 
   return (
-    <div style={{ marginTop: 40 }}>
-      <h2>Upload Thumbnail</h2>
+    <div style={{ marginTop: showTitle ? 40 : 0 }}>
+      {showTitle && <h2>Upload Thumbnail</h2>}
       <form onSubmit={handleSubmit}>
         <div style={{ marginBottom: 12 }}>
           <label htmlFor="article" style={{ marginRight: 8 }}>Select article:</label>
